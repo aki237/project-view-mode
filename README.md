@@ -22,7 +22,7 @@ A minimal side window for Emacs that lists all `project.el` projects with curren
 
 ```elisp
 (use-package project-view-mode
-  :vc (:url "[https://github.com/your-username/project-view-mode](https://github.com/your-username/project-view-mode)")
+  :vc (:url "https://github.com/aki237/project-view-mode")
   :bind ("C-c p v" . project-view-toggle)
   :custom
   (project-view-side 'right)
